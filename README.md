@@ -50,16 +50,16 @@ This project uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant 
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| LangChain | LLM application development |
-| Groq API | Fast LLM inference |
-| Embedding Model | Converts text into numerical vectors |
+| Technology      | Purpose                                  |
+| --------------- | ---------------------------------------- |
+| Python          | Core programming language                |
+| LangChain       | LLM application development              |
+| Groq API        | Fast LLM inference                       |
+| Embedding Model | Converts text into numerical vectors     |
 | Vector Database | Stores and retrieves document embeddings |
-| python-dotenv | Loads environment variables |
-| VS Code | Development environment |
-| Git and GitHub | Version control and project hosting |
+| python-dotenv   | Loads environment variables              |
+| VS Code         | Development environment                  |
+| Git and GitHub  | Version control and project hosting      |
 
 *Note: The exact embedding model and vector database depend on the implementation used in this project.*
 
@@ -189,27 +189,35 @@ Follow the application's prompts to submit a question and receive an answer.
 ## 🔍 Understanding the RAG Pipeline
 
 ### 1. Document Loading
+
 Load documents such as PDFs or text files into the application.
 
 ### 2. Text Splitting
+
 Split long documents into smaller chunks so relevant sections can be retrieved efficiently.
 
 ### 3. Embedding Generation
+
 Convert each document chunk into a vector representation using an embedding model.
 
 ### 4. Vector Store
+
 Store the vectors and associated text in a vector database, such as Chroma.
 
 ### 5. Retrieval
+
 Convert the user's question into a query representation and retrieve the most relevant document chunks.
 
 ### 6. Prompt Construction
+
 Combine the user's question with the retrieved context to create the LLM prompt.
 
 ### 7. Groq LLM Inference
+
 Send the prompt to a supported Groq-hosted model through LangChain.
 
 ### 8. Response Generation
+
 Generate an answer grounded in the retrieved context. The quality depends on document retrieval, prompt design, and model behavior.
 
 ## 💡 Example Use Case
@@ -217,9 +225,11 @@ Generate an answer grounded in the retrieved context. The quality depends on doc
 **Scenario:** Ask questions about a PDF containing technical documentation.
 
 **User question:**
+
 > What is Retrieval-Augmented Generation?
 
 **Application workflow:**
+
 1. Search the indexed documents for relevant passages.
 2. Retrieve the most relevant text chunks.
 3. Pass the question and retrieved context to the Groq-powered LLM.
@@ -257,12 +267,6 @@ By developing this project, you can learn:
 - How to build an end-to-end RAG pipeline.
 - How to manage environment variables securely.
 - How to organize and publish a Python GenAI project on GitHub.
-
-## 👨‍💻 Author
-
-**Vicky Khairnar**
-
-GitHub: [@khairnarvs6-rgb](https://github.com/khairnarvs6-rgb)
 
 ---
 
